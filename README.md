@@ -23,15 +23,16 @@ I am a Software Engineer and Master's student at **SJSU** specializing in high-c
 
 ## 🛠️ Featured Projects
 
-### 🛡️ Hybrid DDoS Intrusion Detection System
-Engineered a real-time detection pipeline monitoring network traffic, achieving **99% recall** using Random Forest and XGBoost.
-- **Highlights:** Optimized inference latency using **ONNX** and **CUDA** for GPU acceleration; integrated **FastAPI** and **Kafka** for high-throughput alerting.
-- **Tech:** Python, Kafka, PyTorch, CUDA, ONNX, Docker, Scikit-learn.
 
 ### 🍽️ Distributed Dining Reservation System
 Built a secure booking engine with geospatial search and conflict-detection.
 - **Highlights:** Implemented **AWS Cognito** for authentication and **GitHub Actions** for CI/CD. Deployed to **AWS Elastic Beanstalk** with automated user notifications via **Amazon SES**.
 - **Tech:** Spring Boot, Next.js, MySQL, AWS (Cognito, Lambda, SES, Elastic Beanstalk), Docker, GitHub Actions.
+
+### 🛡️ Hybrid DDoS Intrusion Detection System
+Engineered a real-time detection pipeline monitoring network traffic, achieving **99% recall** using Random Forest and XGBoost.
+- **Highlights:** Optimized inference latency using **ONNX** and **CUDA** for GPU acceleration; integrated **FastAPI** and **Kafka** for high-throughput alerting.
+- **Tech:** Python, Kafka, PyTorch, CUDA, ONNX, Docker, Scikit-learn.
 
 ### 🤖 Intelligent Event-Module Service
 Developed a multi-agent system for complex workflow management.

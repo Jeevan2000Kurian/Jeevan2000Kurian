@@ -34,7 +34,7 @@ Engineered a real-time detection pipeline monitoring network traffic, achieving 
 - **Highlights:** Optimized inference latency using **ONNX** and **CUDA** for GPU acceleration; integrated **FastAPI** and **Kafka** for high-throughput alerting.
 - **Tech:** Python, Kafka, PyTorch, CUDA, ONNX, Docker, Scikit-learn.
 
-### 🤖 Intelligent Event-Module Service
+### 🤖 Multi-Agent AI Itinerary Orchestrator
 Developed a multi-agent system for complex workflow management.
 - **Highlights:** Integrated **RabbitMQ** for asynchronous messaging and **CrewAI/Vertex AI** for agentic task execution; leveraged Google Maps and Telegram APIs.
 - **Tech:** Java, Python, Spring Boot, RabbitMQ, CrewAI, Vertex AI, PostgreSQL, Docker.

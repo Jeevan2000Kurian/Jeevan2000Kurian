@@ -17,7 +17,7 @@
 ---
 
 ## 🚀 About Me
-I am a Software Engineer and Master's student at **SJSU** specializing in high-concurrency backend architectures and distributed systems. With a background in full-stack development from my time at **Apton Works**, I now focus on building scalable cloud-native applications and exploring the frontier of **Agentic AI** workflows. I am a firm believer in clean code, automated CI/CD, and system observability.
+I am a Software Engineer and Master's student at **SJSU** specializing in high-concurrency backend architectures and distributed systems. With a background in full-stack development from my time at **Apton Works**, I now focus on building scalable cloud-native applications and exploring the frontier of **Agentic AI** workflows. I am a firm believer in clean code, automated CI/CD, and system observability. Outside of my technical work, I stay active through **badminton** and find my creative balance in **singing and playing the guitar**. I'm really excited to be here and would love to tell you more about how my background fits the team
 
 ---
 
